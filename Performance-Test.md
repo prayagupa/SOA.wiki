@@ -16,7 +16,7 @@ POST
 -p postfile     File containing data to POST. Remember also to set -T
 -T content-type Content-type header to use for POST/PUT data, eg. 'application/json'
 
-ab -l -T 'application/json' -n 10000 -c 100 -H "x-request-id: prayag-benchmark-test" -p post-data.json http://127.0.0.1:8080/v1/ad/recommendation
+ab -l -v 2 -T 'application/json' -n 10000 -c 100 -H "x-request-id: prayag-benchmark-test" -p post-data.json http://127.0.0.1:8080/v1/ad/recommendation > perf-result.log
 
 This is ApacheBench, Version 2.3 <$Revision: 1901567 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
