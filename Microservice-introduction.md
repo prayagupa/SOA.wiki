@@ -3,11 +3,12 @@ Microservices are business driven services that can be independently releasable.
 What are attributes of microservice?
 --
 
-SAD BFS
+**BAD CSS**
 
-- Stateful
+- Business domain driven model
 - Aligned with organization: Stream aligned team, [Matthew Skelton and Manuel Pais](https://teamtopologies.com/people)
 - Independently Deployable
-- Business domain driven model
-- Flexible
+
+- Cost less (organizational, technical, scaling, robustness)
+- Stateful
 - maintenable Size
