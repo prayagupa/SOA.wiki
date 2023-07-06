@@ -1,0 +1,4 @@
+- https://learn.microsoft.com/en-us/azure/architecture/microservices/migrate-monolith
+- https://learn.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/identify-microservice-domain-model-boundaries
+- https://aws.amazon.com/blogs/mt/find-your-business-domains-to-start-refactoring-monolithic-applications/
+- https://www.youtube.com/watch?v=am-HXycfalo&ab_channel=Domain-DrivenDesignEurope
