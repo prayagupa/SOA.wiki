@@ -14,7 +14,43 @@ Any access to additional actions and objects beyond the least privilege must be 
 Database Design
 ------
 
-![](https://github.com/tarasowski/backend/blob/master/dynamodb/images/er-diagram-example-rbac.png)
+```mermaid
+erDiagram
+    USER {
+        int user_id
+        varchar username
+        varchar email
+        varchar password
+    }
+    ROLE {
+        int role_id
+        varchar role_name
+    }
+    RESOURCE {
+        int resource_id
+        varchar resource_name
+    }
+    USER_ROLE {
+        int user_id
+        int role_id
+    }
+    ROLE_RESOURCE_PERMISSION {
+        int role_id
+        int resource_id
+        boolean can_add
+        boolean can_edit
+        boolean can_view
+        boolean can_delete
+    }
+
+    USER ||--o{ USER_ROLE : "has role"
+    ROLE ||--o{ USER_ROLE : "assigned to"
+    ROLE ||--o{ ROLE_RESOURCE_PERMISSION : "has permission"
+    RESOURCE ||--o{ ROLE_RESOURCE_PERMISSION : "linked to"
+
+```
+
+- Also see https://github.com/tarasowski/backend/blob/master/dynamodb/005_role_based_access_control.md
 
 
 References
